@@ -63,7 +63,7 @@ With Pro you choose how many there are of each kind, let the two aquariums take 
 
 Pro unlocks the coral reef, your choice of fish in both aquariums, and your own neon sign. The key is permanent, works on two Macs and needs no account.
 
-**[Buy Pro – 29 kr](https://buy.polar.sh/polar_cl_vkRyRozoqviD60wFOFfcCJlpApgFoR674b2zc1KSFOk)** – your key is sent by email right after purchase.
+**[Buy Pro – $2.99 / €2.99 / 29 kr](https://buy.polar.sh/polar_cl_vkRyRozoqviD60wFOFfcCJlpApgFoR674b2zc1KSFOk)** – your key is sent by email right after purchase.
 
 1. Install the free version and open Options in System Settings > Screen Saver.
 2. Paste your key (it starts with `AQUA-`). The Mac is activated right away.
